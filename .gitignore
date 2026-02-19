@@ -46,6 +46,10 @@ chroma_db/
 *.log
 logs/
 
+# Model artifacts
+catboost_info/
+.ruff_cache/
+
 # Misc
 *.bak
 *.tmp
